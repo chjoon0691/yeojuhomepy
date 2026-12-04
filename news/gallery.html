@@ -97,7 +97,7 @@
                     <i class="fas fa-camera-retro text-gray-400 mr-1"></i> 총 <span id="total-count" class="text-blue-600 font-bold">0</span>건의 앨범
                 </div>
                 <div class="flex border border-gray-300 rounded shadow-sm overflow-hidden bg-white w-full sm:w-auto">
-                    <select class="px-3 py-1.5 text-sm md:text-base border-r border-gray-300 text-gray-700 focus:outline-none bg-gray-50 cursor-pointer">
+                    <select class="board-search-select px-3 py-1.5 text-sm md:text-base border-r border-gray-300 text-gray-700 focus:outline-none bg-gray-50 cursor-pointer">
                         <option>제목</option>
                     </select>
                     <input type="text" class="px-3 py-1.5 text-sm md:text-base w-full sm:w-32 md:w-48 focus:outline-none" placeholder="검색어 입력">
@@ -756,6 +756,7 @@
                 renderPagination();
             });
         });
+        window.boardSearch = { data: () => galleryData, render: () => { currentPage = 1; renderGallery(currentPage); } };
     </script>
     <script>const ROOT_PATH = "../";</script>
     <script src="../js/common.js"></script>
@@ -845,5 +846,6 @@
         else start();
     })();
     </script>
+    <script src="../js/board-search.js"></script>
 </body>
 </html>

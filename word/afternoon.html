@@ -115,7 +115,7 @@
 
             <div class="flex justify-end mb-4 border-b border-gray-200 pb-4">
                 <div class="flex border border-gray-300 rounded shadow-sm overflow-hidden bg-white">
-                    <select class="px-3 py-1.5 text-sm md:text-base border-r border-gray-300 text-gray-700 focus:outline-none bg-gray-50 cursor-pointer">
+                    <select class="board-search-select px-3 py-1.5 text-sm md:text-base border-r border-gray-300 text-gray-700 focus:outline-none bg-gray-50 cursor-pointer">
                         <option>제목</option>
                         <option>설교자</option>
                         <option>본문</option>
@@ -417,8 +417,10 @@
         document.addEventListener('DOMContentLoaded', () => {
             loadData();
         });
+        window.boardSearch = { data: () => formattedData, render: () => { currentPage = 1; renderTable(currentPage); } };
     </script>
     <script>const ROOT_PATH = "../";</script>
     <script src="../js/common.js"></script>
+    <script src="../js/board-search.js"></script>
 </body>
 </html>
